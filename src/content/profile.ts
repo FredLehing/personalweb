@@ -54,16 +54,16 @@ export const profile: Profile = {
       place: 'BCS Koolitus AS · Tallinn',
       layers: ['frontend', 'backend', 'data'],
       summary:
-        'Building a greenfield website in a team of three interns: a Java and Spring Boot REST API with PostgreSQL and JWT auth, and a Vue 3 frontend with role-based views. Spec-first and AI-assisted, with Spring AI features such as generating course descriptions from curriculum PDFs.',
+        'Building a greenfield website in a team of three interns: 10+ REST endpoints in Java, Spring Boot and PostgreSQL with JWT and 6 user roles, plus a Vue 3 and TypeScript frontend. Spec-first and AI-assisted, with Spring AI features that turn curriculum PDFs into course descriptions.',
     },
     {
       period: '2026',
-      role: 'Junior AI Full-Stack Developer program',
+      role: 'Junior AI Full-Stack Developer micro-qualification',
       place: 'Vali IT! · Tallinn',
       layers: [],
       milestone: 'Career change',
       summary:
-        'An intensive retraining program in full-stack development and AI integration (Java, Spring, Vue, PostgreSQL), ending in a group project.',
+        'An intensive program in Java, Spring, Vue and PostgreSQL, ending in a group project I led.',
     },
     {
       period: '2024 — 2026',
@@ -71,7 +71,7 @@ export const profile: Profile = {
       place: 'Sportradar AG · Tallinn',
       layers: [],
       summary:
-        'Co-owned cross-team projects with 8 internal teams and 3 products, acted as the escalation point for high-priority issues, and built KPI frameworks and documentation in Jira and Confluence.',
+        "Co-led cross-team projects across 8 internal teams and 3 products, with shared product ownership of coverage. Oversaw readiness for 7 Grand Slams and the 2025 Women's Rugby World Cup, and built KPI frameworks that improved on-time delivery.",
     },
     {
       period: '2022 — 2024',
@@ -79,7 +79,7 @@ export const profile: Profile = {
       place: 'NoCry OÜ · Tallinn',
       layers: [],
       summary:
-        'Managed 50+ product listings across four international Amazon markets, working with shipping, purchasing and sales teams.',
+        'Managed 50+ listings across four Amazon markets and held the #1 Best Seller badge in 3 PPE categories. Helped launch 8 multi-variant products.',
     },
     {
       period: '2018 — 2022',
@@ -87,7 +87,7 @@ export const profile: Profile = {
       place: 'Sportland Eesti AS · Tallinn',
       layers: [],
       summary:
-        "Progressed from cashier to assistant store manager, handling daily operations, staff training and the store's e-shop orders.",
+        "Promoted from cashier to assistant store manager in 2.5 years. Handled daily operations, staff training and the store's e-shop orders.",
     },
   ],
 }
